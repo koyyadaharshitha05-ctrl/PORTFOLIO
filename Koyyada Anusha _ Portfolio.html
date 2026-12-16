@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Koyyada Anusha | Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio and online resume for a computer science student. Visitors read about education, a smart traffic project, skills and certificates, switch between blue and white themes, and try glass, soft UI, flat and brutalist styles.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf2ff;--ink:#0b2253;--muted:#3d5585;--accent:#1d5bd8;--on:#fff;--card:rgba(255,255,255,.55);--line:rgba(255,255,255,.9);--shadow:0 12px 32px rgba(29,91,216,.14);--r:22px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="blue"]{--bg:#0a2a78;--ink:#fff;--muted:#c5d6ff;--accent:#fff;--on:#0a2a78;--card:rgba(255,255,255,.11);--line:rgba(255,255,255,.28);--shadow:0 12px 32px rgba(0,0,0,.25);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;min-height:100vh}
+body[data-style="glass"]{background-image:radial-gradient(circle at 10% 8%,#5b93ff88,transparent 32rem),radial-gradient(circle at 92% 45%,#54c8f077,transparent 30rem),radial-gradient(circle at 25% 95%,#8aa9ff77,transparent 30rem)}
+main{max-width:860px;margin:auto;padding:1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.8rem,10vw,5.5rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.7rem;margin-bottom:.8rem}
+h3{font-size:1.2rem;margin-bottom:.3rem}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}
+button,.btn{font:600 .95rem Figtree,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r)/1.5);padding:.55rem 1rem;cursor:pointer;box-shadow:var(--shadow);text-decoration:none;display:inline-block}
+button[aria-pressed="true"],.primary{background:var(--accent);color:var(--on)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{padding:3.5rem 0 2.5rem}
+header p{max-width:36rem;color:var(--muted);margin:1rem 0 1.5rem;font-size:1.15rem}
+.row{display:flex;flex-wrap:wrap;gap:.7rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:1.5rem;margin-bottom:1.25rem;overflow-wrap:anywhere}
+[data-style="glass"] section{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+ul{list-style:none;padding:0}
+li+li{margin-top:.9rem}
+.muted{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{margin:0;border:1px solid var(--accent);border-radius:var(--r);padding:.2rem .85rem}
+a{color:inherit}
+[data-style="soft"]{--card:var(--bg);--line:transparent;--shadow:8px 8px 18px #b9cbe8,-8px -8px 18px #fff}
+:root[data-theme="blue"] [data-style="soft"]{--shadow:8px 8px 18px #061b50,-8px -8px 18px #0f39a0}
+[data-style="flat"]{--line:transparent;--shadow:none;--r:6px;--card:rgba(29,91,216,.1)}
+:root[data-theme="blue"] [data-style="flat"]{--card:rgba(255,255,255,.1)}
+[data-style="brutal"]{--line:var(--ink);--shadow:6px 6px 0 var(--ink);--r:0px;--card:var(--bg)}
+[data-style="brutal"] section,[data-style="brutal"] button,[data-style="brutal"] .btn{border-width:3px}
+footer{text-align:center;padding:1rem;color:var(--muted)}
+</style>
+</head>
+<body data-style="glass">
+<main>
+<nav class="bar" aria-label="Appearance">
+  <button data-s="glass" aria-pressed="true">Glass</button>
+  <button data-s="soft" aria-pressed="false">Soft</button>
+  <button data-s="flat" aria-pressed="false">Flat</button>
+  <button data-s="brutal" aria-pressed="false">Brutal</button>
+  <button id="theme">Switch to blue</button>
+</nav>
+
+<header>
+  <h1>Koyyada Anusha</h1>
+  <p>Computer Science BTech student in Kodada, Telangana. I want to learn, put my technical skills to work, and grow while helping a company succeed.</p>
+  <div class="row">
+    <a class="btn primary" href="mailto:koyyadaharshitha05@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/koyyada-anusha-52952b435" target="_blank" rel="noopener">View LinkedIn</a>
+  </div>
+</header>
+
+<section>
+  <h2>Project</h2>
+  <h3>Smart Traffic Management for Urban Congestion</h3>
+  <p>An AI-based traffic management system to reduce urban congestion, with vehicle detection and smart signal control.</p>
+  <ul class="chips" style="margin-top:1rem"><li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>MySQL</li></ul>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <p class="muted">Basic level</p>
+  <ul class="chips" style="margin:.5rem 0 1rem"><li>Java</li><li>Python</li><li>Object Oriented Programming</li><li>HTML</li><li>CSS</li></ul>
+  <p>Teamwork and time management</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li><h3>Bachelor of Technology, CSE</h3>Kodada Institute of technology and science for Women<br><span class="muted">2023 to present, CGPA 8.28</span></li>
+    <li><h3>Intermediate, MPC</h3>TSMS Junior College, Siddipet<br><span class="muted">2021 to 2023</span></li>
+    <li><h3>SSC</h3>TSMS, musthyal, Siddipet<br><span class="muted">2020 to 2021, GPA 10.0</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Certificates</h2>
+  <ul>
+    <li>Programming Essentials in Python, Cisco Networking Academy</li>
+    <li>National Level 6-Day Workshop on Web Designing, KITS Women &amp; Vishishta Innovators Pvt. Ltd. with ISTE, May 2025</li>
+    <li>Courses by Simplilearn, IBM, Infosys springboard and Accenture</li>
+    <li>Virtual Experience Program, Forage</li>
+  </ul>
+</section>
+
+<footer>Speaks Telugu, English and Hindi</footer>
+</main>
+<script>
+const root=document.documentElement,theme=document.getElementById('theme');
+function setTheme(t){root.dataset.theme=t;theme.textContent=t==='blue'?'Switch to white':'Switch to blue'}
+theme.onclick=()=>setTheme(root.dataset.theme==='blue'?'white':'blue');
+setTheme(matchMedia('(prefers-color-scheme: dark)').matches?'blue':'white');
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{
+  document.body.dataset.style=b.dataset.s;
+  document.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+});
+</script>
+</body>
+</html>
